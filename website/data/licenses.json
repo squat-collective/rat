@@ -9,7 +9,7 @@
   },
   {
     "name": "boto3",
-    "version": "1.44.9",
+    "version": "1.44.15",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/boto3",
     "component": "runner",
@@ -17,7 +17,7 @@
   },
   {
     "name": "botocore",
-    "version": "1.44.9",
+    "version": "1.44.15",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/botocore",
     "component": "runner",
@@ -25,7 +25,7 @@
   },
   {
     "name": "cachetools",
-    "version": "8.0.2",
+    "version": "8.0.4",
     "license": "MIT",
     "url": "https://github.com/tkem/cachetools/",
     "component": "runner",
@@ -73,7 +73,7 @@
   },
   {
     "name": "grpcio",
-    "version": "1.85.3",
+    "version": "1.86.0",
     "license": "Apache-2.0",
     "url": "https://grpc.io",
     "component": "runner",
@@ -297,7 +297,7 @@
   },
   {
     "name": "coverage",
-    "version": "7.17.5",
+    "version": "7.18.0",
     "license": "Apache-2.0",
     "url": "https://github.com/coveragepy/coveragepy",
     "component": "runner",
@@ -305,7 +305,7 @@
   },
   {
     "name": "grpcio-tools",
-    "version": "1.85.3",
+    "version": "1.86.0",
     "license": "Apache-2.0",
     "url": "https://grpc.io",
     "component": "runner",
@@ -329,7 +329,7 @@
   },
   {
     "name": "packaging",
-    "version": "26.3",
+    "version": "26.4",
     "license": "Apache-2.0 OR BSD-2-Clause",
     "url": "https://github.com/pypa/packaging",
     "component": "runner",
@@ -385,7 +385,7 @@
   },
   {
     "name": "boto3",
-    "version": "1.44.9",
+    "version": "1.44.15",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/boto3",
     "component": "query",
@@ -393,7 +393,7 @@
   },
   {
     "name": "botocore",
-    "version": "1.44.9",
+    "version": "1.44.15",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/botocore",
     "component": "query",
@@ -401,7 +401,7 @@
   },
   {
     "name": "cachetools",
-    "version": "8.0.2",
+    "version": "8.0.4",
     "license": "MIT",
     "url": "https://github.com/tkem/cachetools/",
     "component": "query",
@@ -433,7 +433,7 @@
   },
   {
     "name": "coverage",
-    "version": "7.17.5",
+    "version": "7.18.0",
     "license": "Apache-2.0",
     "url": "https://github.com/coveragepy/coveragepy",
     "component": "query",
@@ -457,7 +457,7 @@
   },
   {
     "name": "grpcio",
-    "version": "1.85.3",
+    "version": "1.86.0",
     "license": "Apache-2.0",
     "url": "https://grpc.io",
     "component": "query",
@@ -465,7 +465,7 @@
   },
   {
     "name": "grpcio-tools",
-    "version": "1.85.3",
+    "version": "1.86.0",
     "license": "Apache-2.0",
     "url": "https://grpc.io",
     "component": "query",
@@ -545,7 +545,7 @@
   },
   {
     "name": "packaging",
-    "version": "26.3",
+    "version": "26.4",
     "license": "Apache-2.0 OR BSD-2-Clause",
     "url": "https://github.com/pypa/packaging",
     "component": "query",

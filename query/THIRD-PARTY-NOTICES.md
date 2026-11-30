@@ -7,17 +7,17 @@
 | Package | Version | License | URL |
 |---------|---------|---------|-----|
 | `annotated-types` | 0.8.0 | MIT | https://github.com/annotated-types/annotated-types |
-| `boto3` | 1.44.9 | Apache-2.0 | https://github.com/boto/boto3 |
-| `botocore` | 1.44.9 | Apache-2.0 | https://github.com/boto/botocore |
-| `cachetools` | 8.0.2 | MIT | https://github.com/tkem/cachetools/ |
+| `boto3` | 1.44.15 | Apache-2.0 | https://github.com/boto/boto3 |
+| `botocore` | 1.44.15 | Apache-2.0 | https://github.com/boto/botocore |
+| `cachetools` | 8.0.4 | MIT | https://github.com/tkem/cachetools/ |
 | `certifi` | 2026.11.20 | Mozilla Public License 2.0 (MPL 2.0) | https://github.com/certifi/python-certifi |
 | `charset-normalizer` | 3.5.3 | MIT | https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md |
 | `click` | 8.5.1 | BSD-3-Clause | https://github.com/pallets/click/ |
-| `coverage` | 7.17.5 | Apache-2.0 | https://github.com/coveragepy/coveragepy |
+| `coverage` | 7.18.0 | Apache-2.0 | https://github.com/coveragepy/coveragepy |
 | `duckdb` | 2.0.1 | MIT License | https://github.com/duckdb/duckdb-python |
 | `fsspec` | 2026.9.0 | BSD-3-Clause | https://github.com/fsspec/filesystem_spec |
-| `grpcio` | 1.85.3 | Apache-2.0 | https://grpc.io |
-| `grpcio-tools` | 1.85.3 | Apache-2.0 | https://grpc.io |
+| `grpcio` | 1.86.0 | Apache-2.0 | https://grpc.io |
+| `grpcio-tools` | 1.86.0 | Apache-2.0 | https://grpc.io |
 | `idna` | 3.20 | BSD-3-Clause | https://github.com/kjd/idna |
 | `iniconfig` | 2.3.1 | MIT | https://github.com/pytest-dev/iniconfig |
 | `Jinja2` | 3.1.6 | BSD License | https://github.com/pallets/jinja/ |
@@ -27,7 +27,7 @@
 | `mdurl` | 0.1.2 | MIT License | https://github.com/executablebooks/mdurl |
 | `mmh3` | 5.3.1 | MIT License | https://pypi.org/project/mmh3/ |
 | `nodeenv` | 1.12.0 | BSD License | https://github.com/ekalinin/nodeenv |
-| `packaging` | 26.3 | Apache-2.0 OR BSD-2-Clause | https://github.com/pypa/packaging |
+| `packaging` | 26.4 | Apache-2.0 OR BSD-2-Clause | https://github.com/pypa/packaging |
 | `pluggy` | 1.7.0 | MIT License | https://github.com/pytest-dev/pluggy |
 | `protobuf` | 7.36.2 | 3-Clause BSD License | https://developers.google.com/protocol-buffers/ |
 | `pyarrow` | 26.0.1 | Apache-2.0 | https://arrow.apache.org/ |

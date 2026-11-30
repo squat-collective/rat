@@ -7,15 +7,15 @@
 | Package | Version | License | URL |
 |---------|---------|---------|-----|
 | `annotated-types` | 0.8.0 | MIT | https://github.com/annotated-types/annotated-types |
-| `boto3` | 1.44.9 | Apache-2.0 | https://github.com/boto/boto3 |
-| `botocore` | 1.44.9 | Apache-2.0 | https://github.com/boto/botocore |
-| `cachetools` | 8.0.2 | MIT | https://github.com/tkem/cachetools/ |
+| `boto3` | 1.44.15 | Apache-2.0 | https://github.com/boto/boto3 |
+| `botocore` | 1.44.15 | Apache-2.0 | https://github.com/boto/botocore |
+| `cachetools` | 8.0.4 | MIT | https://github.com/tkem/cachetools/ |
 | `certifi` | 2026.11.20 | Mozilla Public License 2.0 (MPL 2.0) | https://github.com/certifi/python-certifi |
 | `charset-normalizer` | 3.5.3 | MIT | https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md |
 | `click` | 8.5.1 | BSD-3-Clause | https://github.com/pallets/click/ |
 | `duckdb` | 2.0.1 | MIT License | https://github.com/duckdb/duckdb-python |
 | `fsspec` | 2026.9.0 | BSD-3-Clause | https://github.com/fsspec/filesystem_spec |
-| `grpcio` | 1.85.3 | Apache-2.0 | https://grpc.io |
+| `grpcio` | 1.86.0 | Apache-2.0 | https://grpc.io |
 | `idna` | 3.20 | BSD-3-Clause | https://github.com/kjd/idna |
 | `Jinja2` | 3.1.6 | BSD License | https://github.com/pallets/jinja/ |
 | `jmespath` | 1.1.0 | MIT License | https://github.com/jmespath/jmespath.py |
@@ -48,11 +48,11 @@
 
 | Package | Version | License | URL |
 |---------|---------|---------|-----|
-| `coverage` | 7.17.5 | Apache-2.0 | https://github.com/coveragepy/coveragepy |
-| `grpcio-tools` | 1.85.3 | Apache-2.0 | https://grpc.io |
+| `coverage` | 7.18.0 | Apache-2.0 | https://github.com/coveragepy/coveragepy |
+| `grpcio-tools` | 1.86.0 | Apache-2.0 | https://grpc.io |
 | `iniconfig` | 2.3.1 | MIT | https://github.com/pytest-dev/iniconfig |
 | `nodeenv` | 1.12.0 | BSD License | https://github.com/ekalinin/nodeenv |
-| `packaging` | 26.3 | Apache-2.0 OR BSD-2-Clause | https://github.com/pypa/packaging |
+| `packaging` | 26.4 | Apache-2.0 OR BSD-2-Clause | https://github.com/pypa/packaging |
 | `pluggy` | 1.7.0 | MIT License | https://github.com/pytest-dev/pluggy |
 | `pyright` | 1.1.414 | MIT | https://github.com/RobertCraigie/pyright-python |
 | `pytest` | 9.2.0 | MIT | https://docs.pytest.org/en/latest/ |
