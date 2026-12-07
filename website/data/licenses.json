@@ -9,7 +9,7 @@
   },
   {
     "name": "boto3",
-    "version": "1.44.15",
+    "version": "1.44.19",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/boto3",
     "component": "runner",
@@ -17,7 +17,7 @@
   },
   {
     "name": "botocore",
-    "version": "1.44.15",
+    "version": "1.44.19",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/botocore",
     "component": "runner",
@@ -25,7 +25,7 @@
   },
   {
     "name": "cachetools",
-    "version": "8.0.4",
+    "version": "8.0.5",
     "license": "MIT",
     "url": "https://github.com/tkem/cachetools/",
     "component": "runner",
@@ -34,7 +34,7 @@
   {
     "name": "certifi",
     "version": "2026.11.20",
-    "license": "Mozilla Public License 2.0 (MPL 2.0)",
+    "license": "MPL-2.0; Mozilla Public License 2.0 (MPL 2.0)",
     "url": "https://github.com/certifi/python-certifi",
     "component": "runner",
     "scope": "runtime"
@@ -81,7 +81,7 @@
   },
   {
     "name": "idna",
-    "version": "3.20",
+    "version": "3.21",
     "license": "BSD-3-Clause",
     "url": "https://github.com/kjd/idna",
     "component": "runner",
@@ -98,7 +98,7 @@
   {
     "name": "jmespath",
     "version": "1.1.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/jmespath/jmespath.py",
     "component": "runner",
     "scope": "runtime"
@@ -129,8 +129,8 @@
   },
   {
     "name": "mmh3",
-    "version": "5.3.1",
-    "license": "MIT License",
+    "version": "5.3.2",
+    "license": "MIT License; MIT License\n\nCopyright (c) 2011-2026 Hajime Senuma\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
     "url": "https://pypi.org/project/mmh3/",
     "component": "runner",
     "scope": "runtime"
@@ -194,15 +194,15 @@
   {
     "name": "pyroaring",
     "version": "1.2.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/Ezibenroc/PyRoaringBitMap",
     "component": "runner",
     "scope": "runtime"
   },
   {
     "name": "python-dateutil",
-    "version": "2.9.0.post0",
-    "license": "Apache Software License; BSD License",
+    "version": "2.9.0post0",
+    "license": "Apache Software License; BSD License; Dual License",
     "url": "https://github.com/dateutil/dateutil",
     "component": "runner",
     "scope": "runtime"
@@ -210,7 +210,7 @@
   {
     "name": "PyYAML",
     "version": "6.0.4",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://pyyaml.org/",
     "component": "runner",
     "scope": "runtime"
@@ -218,7 +218,7 @@
   {
     "name": "requests",
     "version": "2.34.2",
-    "license": "Apache Software License",
+    "license": "Apache Software License; Apache-2.0",
     "url": "https://github.com/psf/requests",
     "component": "runner",
     "scope": "runtime"
@@ -226,7 +226,7 @@
   {
     "name": "rich",
     "version": "15.0.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/Textualize/rich",
     "component": "runner",
     "scope": "runtime"
@@ -234,7 +234,7 @@
   {
     "name": "s3transfer",
     "version": "0.19.3",
-    "license": "Apache Software License",
+    "license": "Apache License 2.0; Apache Software License",
     "url": "https://github.com/boto/s3transfer",
     "component": "runner",
     "scope": "runtime"
@@ -242,7 +242,7 @@
   {
     "name": "six",
     "version": "1.17.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/benjaminp/six",
     "component": "runner",
     "scope": "runtime"
@@ -250,7 +250,7 @@
   {
     "name": "strictyaml",
     "version": "1.7.3",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://hitchdev.com/strictyaml",
     "component": "runner",
     "scope": "runtime"
@@ -289,7 +289,7 @@
   },
   {
     "name": "zstandard",
-    "version": "0.25.0",
+    "version": "0.26.0",
     "license": "BSD-3-Clause",
     "url": "https://github.com/indygreg/python-zstandard",
     "component": "runner",
@@ -322,7 +322,7 @@
   {
     "name": "nodeenv",
     "version": "1.12.0",
-    "license": "BSD License",
+    "license": "BSD; BSD License",
     "url": "https://github.com/ekalinin/nodeenv",
     "component": "runner",
     "scope": "dev"
@@ -338,7 +338,7 @@
   {
     "name": "pluggy",
     "version": "1.7.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/pytest-dev/pluggy",
     "component": "runner",
     "scope": "dev"
@@ -385,7 +385,7 @@
   },
   {
     "name": "boto3",
-    "version": "1.44.15",
+    "version": "1.44.19",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/boto3",
     "component": "query",
@@ -393,7 +393,7 @@
   },
   {
     "name": "botocore",
-    "version": "1.44.15",
+    "version": "1.44.19",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/botocore",
     "component": "query",
@@ -401,7 +401,7 @@
   },
   {
     "name": "cachetools",
-    "version": "8.0.4",
+    "version": "8.0.5",
     "license": "MIT",
     "url": "https://github.com/tkem/cachetools/",
     "component": "query",
@@ -410,7 +410,7 @@
   {
     "name": "certifi",
     "version": "2026.11.20",
-    "license": "Mozilla Public License 2.0 (MPL 2.0)",
+    "license": "MPL-2.0; Mozilla Public License 2.0 (MPL 2.0)",
     "url": "https://github.com/certifi/python-certifi",
     "component": "query",
     "scope": "runtime"
@@ -473,7 +473,7 @@
   },
   {
     "name": "idna",
-    "version": "3.20",
+    "version": "3.21",
     "license": "BSD-3-Clause",
     "url": "https://github.com/kjd/idna",
     "component": "query",
@@ -498,7 +498,7 @@
   {
     "name": "jmespath",
     "version": "1.1.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/jmespath/jmespath.py",
     "component": "query",
     "scope": "runtime"
@@ -529,8 +529,8 @@
   },
   {
     "name": "mmh3",
-    "version": "5.3.1",
-    "license": "MIT License",
+    "version": "5.3.2",
+    "license": "MIT License; MIT License\n\nCopyright (c) 2011-2026 Hajime Senuma\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
     "url": "https://pypi.org/project/mmh3/",
     "component": "query",
     "scope": "runtime"
@@ -538,7 +538,7 @@
   {
     "name": "nodeenv",
     "version": "1.12.0",
-    "license": "BSD License",
+    "license": "BSD; BSD License",
     "url": "https://github.com/ekalinin/nodeenv",
     "component": "query",
     "scope": "runtime"
@@ -554,7 +554,7 @@
   {
     "name": "pluggy",
     "version": "1.7.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/pytest-dev/pluggy",
     "component": "query",
     "scope": "runtime"
@@ -626,7 +626,7 @@
   {
     "name": "pyroaring",
     "version": "1.2.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/Ezibenroc/PyRoaringBitMap",
     "component": "query",
     "scope": "runtime"
@@ -649,8 +649,8 @@
   },
   {
     "name": "python-dateutil",
-    "version": "2.9.0.post0",
-    "license": "Apache Software License; BSD License",
+    "version": "2.9.0post0",
+    "license": "Apache Software License; BSD License; Dual License",
     "url": "https://github.com/dateutil/dateutil",
     "component": "query",
     "scope": "runtime"
@@ -658,7 +658,7 @@
   {
     "name": "PyYAML",
     "version": "6.0.4",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://pyyaml.org/",
     "component": "query",
     "scope": "runtime"
@@ -666,7 +666,7 @@
   {
     "name": "requests",
     "version": "2.34.2",
-    "license": "Apache Software License",
+    "license": "Apache Software License; Apache-2.0",
     "url": "https://github.com/psf/requests",
     "component": "query",
     "scope": "runtime"
@@ -674,7 +674,7 @@
   {
     "name": "rich",
     "version": "15.0.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/Textualize/rich",
     "component": "query",
     "scope": "runtime"
@@ -690,7 +690,7 @@
   {
     "name": "s3transfer",
     "version": "0.19.3",
-    "license": "Apache Software License",
+    "license": "Apache License 2.0; Apache Software License",
     "url": "https://github.com/boto/s3transfer",
     "component": "query",
     "scope": "runtime"
@@ -698,7 +698,7 @@
   {
     "name": "six",
     "version": "1.17.0",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://github.com/benjaminp/six",
     "component": "query",
     "scope": "runtime"
@@ -706,7 +706,7 @@
   {
     "name": "strictyaml",
     "version": "1.7.3",
-    "license": "MIT License",
+    "license": "MIT; MIT License",
     "url": "https://hitchdev.com/strictyaml",
     "component": "query",
     "scope": "runtime"
@@ -745,7 +745,7 @@
   },
   {
     "name": "zstandard",
-    "version": "0.25.0",
+    "version": "0.26.0",
     "license": "BSD-3-Clause",
     "url": "https://github.com/indygreg/python-zstandard",
     "component": "query",
