@@ -7,8 +7,8 @@
 | Package | Version | License | URL |
 |---------|---------|---------|-----|
 | `annotated-types` | 0.8.0 | MIT | https://github.com/annotated-types/annotated-types |
-| `boto3` | 1.44.19 | Apache-2.0 | https://github.com/boto/boto3 |
-| `botocore` | 1.44.19 | Apache-2.0 | https://github.com/boto/botocore |
+| `boto3` | 1.45.0 | Apache-2.0 | https://github.com/boto/boto3 |
+| `botocore` | 1.45.0 | Apache-2.0 | https://github.com/boto/botocore |
 | `cachetools` | 8.0.5 | MIT | https://github.com/tkem/cachetools/ |
 | `certifi` | 2026.11.20 | MPL-2.0; Mozilla Public License 2.0 (MPL 2.0) | https://github.com/certifi/python-certifi |
 | `charset-normalizer` | 3.5.3 | MIT | https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md |
@@ -16,9 +16,9 @@
 | `coverage` | 7.18.0 | Apache-2.0 | https://github.com/coveragepy/coveragepy |
 | `duckdb` | 2.0.1 | MIT License | https://github.com/duckdb/duckdb-python |
 | `fsspec` | 2026.9.0 | BSD-3-Clause | https://github.com/fsspec/filesystem_spec |
-| `grpcio` | 1.86.0 | Apache-2.0 | https://grpc.io |
-| `grpcio-tools` | 1.86.0 | Apache-2.0 | https://grpc.io |
-| `idna` | 3.21 | BSD-3-Clause | https://github.com/kjd/idna |
+| `grpcio` | 1.86.1 | Apache-2.0 | https://grpc.io |
+| `grpcio-tools` | 1.86.1 | Apache-2.0 | https://grpc.io |
+| `idna` | 3.22 | BSD-3-Clause | https://github.com/kjd/idna |
 | `iniconfig` | 2.3.1 | MIT | https://github.com/pytest-dev/iniconfig |
 | `Jinja2` | 3.1.6 | BSD License | https://github.com/pallets/jinja/ |
 | `jmespath` | 1.1.0 | MIT; MIT License | https://github.com/jmespath/jmespath.py |
@@ -49,7 +49,7 @@ SOFTWARE. | https://pypi.org/project/mmh3/ |
 | `nodeenv` | 1.12.0 | BSD; BSD License | https://github.com/ekalinin/nodeenv |
 | `packaging` | 26.4 | Apache-2.0 OR BSD-2-Clause | https://github.com/pypa/packaging |
 | `pluggy` | 1.7.0 | MIT; MIT License | https://github.com/pytest-dev/pluggy |
-| `protobuf` | 7.36.2 | 3-Clause BSD License | https://developers.google.com/protocol-buffers/ |
+| `protobuf` | 7.37.0 | BSD-3-Clause | https://developers.google.com/protocol-buffers/ |
 | `pyarrow` | 26.0.1 | Apache-2.0 | https://arrow.apache.org/ |
 | `pydantic` | 2.14.4 | MIT | https://github.com/pydantic/pydantic |
 | `pydantic_core` | 2.50.5 | MIT | https://github.com/pydantic |
@@ -60,17 +60,17 @@ SOFTWARE. | https://pypi.org/project/mmh3/ |
 | `pyroaring` | 1.2.0 | MIT; MIT License | https://github.com/Ezibenroc/PyRoaringBitMap |
 | `pytest` | 9.2.0 | MIT | https://docs.pytest.org/en/latest/ |
 | `pytest-cov` | 7.1.0 | MIT | https://pytest-cov.readthedocs.io/en/latest/changelog.html |
-| `python-dateutil` | 2.9.0post0 | Apache Software License; BSD License; Dual License | https://github.com/dateutil/dateutil |
+| `python-dateutil` | 4.0.0 | BSD-3-Clause | https://github.com/dateutil/dateutil |
 | `PyYAML` | 6.0.4 | MIT; MIT License | https://pyyaml.org/ |
 | `requests` | 2.34.2 | Apache Software License; Apache-2.0 | https://github.com/psf/requests |
 | `rich` | 15.0.0 | MIT; MIT License | https://github.com/Textualize/rich |
 | `ruff` | 0.15.15 | MIT | https://docs.astral.sh/ruff |
-| `s3transfer` | 0.19.3 | Apache License 2.0; Apache Software License | https://github.com/boto/s3transfer |
-| `six` | 1.17.0 | MIT; MIT License | https://github.com/benjaminp/six |
+| `s3transfer` | 0.19.4 | Apache License 2.0; Apache Software License | https://github.com/boto/s3transfer |
 | `strictyaml` | 1.7.3 | MIT; MIT License | https://hitchdev.com/strictyaml |
 | `tenacity` | 9.2.1 | Apache-2.0 | https://github.com/jd/tenacity |
 | `typing-inspection` | 0.4.5 | MIT | https://github.com/pydantic/typing-inspection |
 | `typing_extensions` | 4.16.0 | PSF-2.0 | https://github.com/python/typing_extensions |
+| `tzdata` | 2026.6 | Apache-2.0 | https://github.com/python/tzdata |
 | `urllib3` | 2.8.0 | MIT | https://github.com/urllib3/urllib3/blob/main/CHANGES.rst |
 | `zstandard` | 0.26.0 | BSD-3-Clause | https://github.com/indygreg/python-zstandard |
 

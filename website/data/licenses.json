@@ -9,7 +9,7 @@
   },
   {
     "name": "boto3",
-    "version": "1.44.19",
+    "version": "1.45.0",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/boto3",
     "component": "runner",
@@ -17,7 +17,7 @@
   },
   {
     "name": "botocore",
-    "version": "1.44.19",
+    "version": "1.45.0",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/botocore",
     "component": "runner",
@@ -73,7 +73,7 @@
   },
   {
     "name": "grpcio",
-    "version": "1.86.0",
+    "version": "1.86.1",
     "license": "Apache-2.0",
     "url": "https://grpc.io",
     "component": "runner",
@@ -81,7 +81,7 @@
   },
   {
     "name": "idna",
-    "version": "3.21",
+    "version": "3.22",
     "license": "BSD-3-Clause",
     "url": "https://github.com/kjd/idna",
     "component": "runner",
@@ -137,8 +137,8 @@
   },
   {
     "name": "protobuf",
-    "version": "7.36.2",
-    "license": "3-Clause BSD License",
+    "version": "7.37.0",
+    "license": "BSD-3-Clause",
     "url": "https://developers.google.com/protocol-buffers/",
     "component": "runner",
     "scope": "runtime"
@@ -201,8 +201,8 @@
   },
   {
     "name": "python-dateutil",
-    "version": "2.9.0post0",
-    "license": "Apache Software License; BSD License; Dual License",
+    "version": "4.0.0",
+    "license": "BSD-3-Clause",
     "url": "https://github.com/dateutil/dateutil",
     "component": "runner",
     "scope": "runtime"
@@ -233,17 +233,9 @@
   },
   {
     "name": "s3transfer",
-    "version": "0.19.3",
+    "version": "0.19.4",
     "license": "Apache License 2.0; Apache Software License",
     "url": "https://github.com/boto/s3transfer",
-    "component": "runner",
-    "scope": "runtime"
-  },
-  {
-    "name": "six",
-    "version": "1.17.0",
-    "license": "MIT; MIT License",
-    "url": "https://github.com/benjaminp/six",
     "component": "runner",
     "scope": "runtime"
   },
@@ -280,6 +272,14 @@
     "scope": "runtime"
   },
   {
+    "name": "tzdata",
+    "version": "2026.6",
+    "license": "Apache-2.0",
+    "url": "https://github.com/python/tzdata",
+    "component": "runner",
+    "scope": "runtime"
+  },
+  {
     "name": "urllib3",
     "version": "2.8.0",
     "license": "MIT",
@@ -305,7 +305,7 @@
   },
   {
     "name": "grpcio-tools",
-    "version": "1.86.0",
+    "version": "1.86.1",
     "license": "Apache-2.0",
     "url": "https://grpc.io",
     "component": "runner",
@@ -385,7 +385,7 @@
   },
   {
     "name": "boto3",
-    "version": "1.44.19",
+    "version": "1.45.0",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/boto3",
     "component": "query",
@@ -393,7 +393,7 @@
   },
   {
     "name": "botocore",
-    "version": "1.44.19",
+    "version": "1.45.0",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/botocore",
     "component": "query",
@@ -457,7 +457,7 @@
   },
   {
     "name": "grpcio",
-    "version": "1.86.0",
+    "version": "1.86.1",
     "license": "Apache-2.0",
     "url": "https://grpc.io",
     "component": "query",
@@ -465,7 +465,7 @@
   },
   {
     "name": "grpcio-tools",
-    "version": "1.86.0",
+    "version": "1.86.1",
     "license": "Apache-2.0",
     "url": "https://grpc.io",
     "component": "query",
@@ -473,7 +473,7 @@
   },
   {
     "name": "idna",
-    "version": "3.21",
+    "version": "3.22",
     "license": "BSD-3-Clause",
     "url": "https://github.com/kjd/idna",
     "component": "query",
@@ -561,8 +561,8 @@
   },
   {
     "name": "protobuf",
-    "version": "7.36.2",
-    "license": "3-Clause BSD License",
+    "version": "7.37.0",
+    "license": "BSD-3-Clause",
     "url": "https://developers.google.com/protocol-buffers/",
     "component": "query",
     "scope": "runtime"
@@ -649,8 +649,8 @@
   },
   {
     "name": "python-dateutil",
-    "version": "2.9.0post0",
-    "license": "Apache Software License; BSD License; Dual License",
+    "version": "4.0.0",
+    "license": "BSD-3-Clause",
     "url": "https://github.com/dateutil/dateutil",
     "component": "query",
     "scope": "runtime"
@@ -689,17 +689,9 @@
   },
   {
     "name": "s3transfer",
-    "version": "0.19.3",
+    "version": "0.19.4",
     "license": "Apache License 2.0; Apache Software License",
     "url": "https://github.com/boto/s3transfer",
-    "component": "query",
-    "scope": "runtime"
-  },
-  {
-    "name": "six",
-    "version": "1.17.0",
-    "license": "MIT; MIT License",
-    "url": "https://github.com/benjaminp/six",
     "component": "query",
     "scope": "runtime"
   },
@@ -732,6 +724,14 @@
     "version": "4.16.0",
     "license": "PSF-2.0",
     "url": "https://github.com/python/typing_extensions",
+    "component": "query",
+    "scope": "runtime"
+  },
+  {
+    "name": "tzdata",
+    "version": "2026.6",
+    "license": "Apache-2.0",
+    "url": "https://github.com/python/tzdata",
     "component": "query",
     "scope": "runtime"
   },
