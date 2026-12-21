@@ -7,8 +7,8 @@
 | Package | Version | License | URL |
 |---------|---------|---------|-----|
 | `annotated-types` | 0.8.0 | MIT | https://github.com/annotated-types/annotated-types |
-| `boto3` | 1.45.0 | Apache-2.0 | https://github.com/boto/boto3 |
-| `botocore` | 1.45.0 | Apache-2.0 | https://github.com/boto/botocore |
+| `boto3` | 1.45.5 | Apache-2.0 | https://github.com/boto/boto3 |
+| `botocore` | 1.45.5 | Apache-2.0 | https://github.com/boto/botocore |
 | `cachetools` | 8.0.5 | MIT | https://github.com/tkem/cachetools/ |
 | `certifi` | 2026.11.20 | MPL-2.0; Mozilla Public License 2.0 (MPL 2.0) | https://github.com/certifi/python-certifi |
 | `charset-normalizer` | 3.5.3 | MIT | https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md |
@@ -19,7 +19,7 @@
 | `idna` | 3.22 | BSD-3-Clause | https://github.com/kjd/idna |
 | `Jinja2` | 3.1.6 | BSD License | https://github.com/pallets/jinja/ |
 | `jmespath` | 1.1.0 | MIT; MIT License | https://github.com/jmespath/jmespath.py |
-| `markdown-it-py` | 4.3.0 | MIT License | https://github.com/executablebooks/markdown-it-py |
+| `markdown-it-py` | 4.4.0 | MIT License | https://github.com/executablebooks/markdown-it-py |
 | `MarkupSafe` | 3.0.4 | BSD-3-Clause | https://github.com/pallets/markupsafe/ |
 | `mdurl` | 0.1.2 | MIT License | https://github.com/executablebooks/mdurl |
 | `mmh3` | 5.3.2 | MIT License; MIT License
@@ -43,16 +43,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE. | https://pypi.org/project/mmh3/ |
-| `protobuf` | 7.37.0 | BSD-3-Clause | https://developers.google.com/protocol-buffers/ |
-| `pyarrow` | 26.0.1 | Apache-2.0 | https://arrow.apache.org/ |
+| `protobuf` | 7.37.1 | BSD-3-Clause | https://developers.google.com/protocol-buffers/ |
+| `pyarrow` | 27.0.0 | Apache-2.0 | https://arrow.apache.org/ |
 | `pydantic` | 2.14.4 | MIT | https://github.com/pydantic/pydantic |
 | `pydantic_core` | 2.50.5 | MIT | https://github.com/pydantic |
 | `Pygments` | 2.21.0 | BSD-2-Clause | https://pygments.org |
 | `pyiceberg` | 0.12.0 | Apache-2.0 | https://py.iceberg.apache.org/ |
-| `pyparsing` | 3.3.3 | MIT | https://github.com/pyparsing/pyparsing/ |
+| `pyparsing` | 3.3.4 | MIT | https://github.com/pyparsing/pyparsing/ |
 | `pyroaring` | 1.2.0 | MIT; MIT License | https://github.com/Ezibenroc/PyRoaringBitMap |
 | `python-dateutil` | 4.0.0 | BSD-3-Clause | https://github.com/dateutil/dateutil |
-| `PyYAML` | 6.0.4 | MIT; MIT License | https://pyyaml.org/ |
+| `PyYAML` | 6.0.5 | MIT; MIT License | https://pyyaml.org/ |
 | `requests` | 2.34.2 | Apache Software License; Apache-2.0 | https://github.com/psf/requests |
 | `rich` | 15.0.0 | MIT; MIT License | https://github.com/Textualize/rich |
 | `s3transfer` | 0.19.4 | Apache License 2.0; Apache Software License | https://github.com/boto/s3transfer |
@@ -61,7 +61,7 @@ SOFTWARE. | https://pypi.org/project/mmh3/ |
 | `typing-inspection` | 0.4.5 | MIT | https://github.com/pydantic/typing-inspection |
 | `typing_extensions` | 4.16.0 | PSF-2.0 | https://github.com/python/typing_extensions |
 | `tzdata` | 2026.6 | Apache-2.0 | https://github.com/python/tzdata |
-| `urllib3` | 2.8.0 | MIT | https://github.com/urllib3/urllib3/blob/main/CHANGES.rst |
+| `urllib3` | 2.8.1 | MIT | https://github.com/urllib3/urllib3/blob/main/CHANGES.rst |
 | `zstandard` | 0.26.0 | BSD-3-Clause | https://github.com/indygreg/python-zstandard |
 
 ## Development Dependencies
