@@ -1,7 +1,7 @@
 [
   {
     "name": "annotated-types",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "license": "MIT",
     "url": "https://github.com/annotated-types/annotated-types",
     "component": "runner",
@@ -9,7 +9,7 @@
   },
   {
     "name": "boto3",
-    "version": "1.45.5",
+    "version": "1.45.8",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/boto3",
     "component": "runner",
@@ -17,7 +17,7 @@
   },
   {
     "name": "botocore",
-    "version": "1.45.5",
+    "version": "1.45.8",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/botocore",
     "component": "runner",
@@ -169,7 +169,7 @@
   },
   {
     "name": "Pygments",
-    "version": "2.21.0",
+    "version": "2.21.1",
     "license": "BSD-2-Clause",
     "url": "https://pygments.org",
     "component": "runner",
@@ -233,7 +233,7 @@
   },
   {
     "name": "s3transfer",
-    "version": "0.19.4",
+    "version": "0.19.5",
     "license": "Apache License 2.0; Apache Software License",
     "url": "https://github.com/boto/s3transfer",
     "component": "runner",
@@ -297,7 +297,7 @@
   },
   {
     "name": "coverage",
-    "version": "7.18.0",
+    "version": "7.18.1",
     "license": "Apache-2.0",
     "url": "https://github.com/coveragepy/coveragepy",
     "component": "runner",
@@ -377,7 +377,7 @@
   },
   {
     "name": "annotated-types",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "license": "MIT",
     "url": "https://github.com/annotated-types/annotated-types",
     "component": "query",
@@ -385,7 +385,7 @@
   },
   {
     "name": "boto3",
-    "version": "1.45.5",
+    "version": "1.45.8",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/boto3",
     "component": "query",
@@ -393,7 +393,7 @@
   },
   {
     "name": "botocore",
-    "version": "1.45.5",
+    "version": "1.45.8",
     "license": "Apache-2.0",
     "url": "https://github.com/boto/botocore",
     "component": "query",
@@ -433,7 +433,7 @@
   },
   {
     "name": "coverage",
-    "version": "7.18.0",
+    "version": "7.18.1",
     "license": "Apache-2.0",
     "url": "https://github.com/coveragepy/coveragepy",
     "component": "query",
@@ -593,7 +593,7 @@
   },
   {
     "name": "Pygments",
-    "version": "2.21.0",
+    "version": "2.21.1",
     "license": "BSD-2-Clause",
     "url": "https://pygments.org",
     "component": "query",
@@ -689,7 +689,7 @@
   },
   {
     "name": "s3transfer",
-    "version": "0.19.4",
+    "version": "0.19.5",
     "license": "Apache License 2.0; Apache Software License",
     "url": "https://github.com/boto/s3transfer",
     "component": "query",
